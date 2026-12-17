@@ -10,10 +10,9 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?&pause=1000&color=F72281&random=false&width=800&lines=You+should+strive+for+perfectness+of+your+code+and+improve+it)](https://git.io/typing-svg)
   
   ### :man_technologist: About Me :
-  - 🔭 I am a beginning frontend developer with previous experience in bank lending.
+  - 🔭 I am a middle frontend developer.
   - 🌱 I'm currently looking for a job.
   - ✉️ You can find me here: [![Linkedin Badge](https://img.shields.io/badge/-linkedin-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/artem-dolgopolov-481582234/)
-  - ☝️ The significant part of my projects is on my school account (move it to my pesonal github account soon).
 ---
 
 ### :hammer_and_wrench: Languages and Tools :
